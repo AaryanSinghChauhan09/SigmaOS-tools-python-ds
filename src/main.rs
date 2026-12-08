@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-tools-python-ds — notebook cell executor CLI.
 //!
 //! Commands:

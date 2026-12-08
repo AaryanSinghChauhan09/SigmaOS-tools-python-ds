@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 /// Python notebook cell model and kernel execution bridge for SigmaOS Jupyter-compat.
 
 #[derive(Debug, Clone, PartialEq)]
