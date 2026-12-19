@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-python-ds-maintenance
-description: Maintain SigmaOS-tools-python-ds (system): tools python ds component
+description: "Maintain SigmaOS-tools-python-ds (system): tools python ds component"
 ---
 
 # SigmaOS-tools-python-ds Maintenance & Parity Skill
