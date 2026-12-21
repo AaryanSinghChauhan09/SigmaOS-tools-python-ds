@@ -7,7 +7,7 @@ description = "Python notebook cell model and kernel execution bridge for SigmaO
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["tools-python-ds", "sigmaos-tools-python-ds"]
 depends_on = []
 
 [maturity]
