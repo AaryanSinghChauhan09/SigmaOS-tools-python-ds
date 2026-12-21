@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** tools python ds component
+- **Description:** Python notebook cell model and kernel execution bridge for SigmaOS Jupyter-compat
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-tools-python-ds` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

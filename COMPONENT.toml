@@ -3,7 +3,7 @@ name = "SigmaOS-tools-python-ds"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "tools python ds component"
+description = "Python notebook cell model and kernel execution bridge for SigmaOS Jupyter-compat"
 upstream = []
 
 [contract]
