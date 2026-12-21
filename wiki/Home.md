@@ -4,7 +4,7 @@ tools python ds component
 
 ## Overview
 
-`SigmaOS-tools-python-ds` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-tools-python-ds` — Python notebook cell model and kernel execution bridge for SigmaOS Jupyter-compat. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
