@@ -4,7 +4,7 @@ tools python ds component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `tools-python-ds`, `sigmaos-tools-python-ds`
 - **Maturity:** Implemented
 - **Language:** rust
 
