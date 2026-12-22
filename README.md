@@ -1,6 +1,6 @@
 # SigmaOS-tools-python-ds
 
-- **Description:** tools python ds component
+- **Description:** Python notebook cell model and kernel execution bridge for SigmaOS Jupyter-compat
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~247 non-empty LOC
 - **Tests:** `tests/` present
