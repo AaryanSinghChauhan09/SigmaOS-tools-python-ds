@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Python notebook cell model and kernel execution bridge for SigmaOS Jupyter-compat"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
