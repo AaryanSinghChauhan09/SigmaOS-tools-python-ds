@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Python notebook cell model and kernel execution bridge for SigmaOS Jupyter-compat
- Python notebook cell model and kernel execution bridge for SigmaOS Jupyter-compat
+ SigmaOS component: Python notebook cell model and kernel execution bridge for SigmaOS Jupyter-compat
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
