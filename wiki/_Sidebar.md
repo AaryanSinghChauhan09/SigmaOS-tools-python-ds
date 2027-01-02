@@ -1,6 +1,7 @@
 ## SigmaOS-tools-python-ds
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-tools-python-ds — Development Plan
 - [tools-python-ds_Wiki](tools-python-ds_Wiki.md) — SigmaOS-tools-python-ds Component Wiki
 
 ## Fleet
