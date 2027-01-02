@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-tools-python-ds"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/tools-python-ds" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/tools_python_ds" \
         "${STAGE}/usr/bin/sigmaos-tools-python-ds"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-tools-python-ds/copyright"
